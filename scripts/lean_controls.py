@@ -14,7 +14,7 @@
   conclusions are about predicates real circuits meet, and that several mutated claims are false,
   not merely unprovable by the reused proof.
 
-This is MOD3_6's script (github.com/wevial/mod3-6-circuit-size) with the file list and patterns changed.
+This is MOD3_6's script (github.com/kokovial/mod3-6-circuit-size) with the file list and patterns changed.
 """
 import os, re, subprocess, sys
 

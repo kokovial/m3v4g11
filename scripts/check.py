@@ -27,7 +27,7 @@ CaDiCaL writes a binary LRAT proof and must exit 20. Then:
   `s VERIFIED UNSAT (job <i>: ` counts.
 
 A job is OK only if all four hold. The proof is then deleted. This is MOD3_6's driver
-(github.com/wevial/mod3-6-circuit-size, scripts/recheck.py) with the job list, the record and the
+(github.com/kokovial/mod3-6-circuit-size, scripts/recheck.py) with the job list, the record and the
 checker invocation changed; resuming, validation, controls and resource planning are the same.
 """
 import calendar, hashlib, math, os, random, re, shutil, subprocess, sys, tempfile, threading, time
